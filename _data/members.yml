@@ -29,7 +29,6 @@ ms:
     email: taemin2271@gmail.com
     photo: taemin.jpg
 
-undergraduate:
   - name: Min-Gyu Chang
     description: "Exploring representation learning for generalized AI models 💫"
     interest:
@@ -48,6 +47,7 @@ undergraduate:
     homepage: https://jun0zo.github.io/
     photo: joonyoung.jpg
 
+undergraduate:
   # - name: Soon-Bum Kwon
   #   description: "Finding the essence of learning by compressing information :brain:"
   #   interest:
@@ -86,15 +86,43 @@ undergraduate:
   #   homepage: 
   #   photo: junesang.jpg
 
-  - name: Jae-Young Yang
-    description: "Understanding how AI represents and reasons about the visual world 🌐"
+  # - name: Jae-Young Yang
+  #   description: "Understanding how AI represents and reasons about the visual world 🌐"
+  #   interest:
+  #     - Computer Vision
+  #     - Spatial Intelligence
+  #     - Interpretability
+  #   email: youngyj0928@cau.ac.kr
+  #   homepage:
+  #   photo: jaeyoung.jpg
+
+  - name: Jaehyun Son
+    description: "Exploring multimodal AI for vision and language :eyes:"
     interest:
+      - Multimodal AI
       - Computer Vision
-      - Spatial Intelligence
-      - Interpretability
-    email: youngyj0928@cau.ac.kr 
-    homepage: 
-    photo: jaeyoung.jpg
+      - Robustness
+    email: sonjaehq@gmail.com
+    photo: Jaehyun.jpg
+
+  - name: Jihwan Kim
+    description: "Exploring why AI models fail and how to evaluate them reliably :mag:"
+    interest:
+      - Robustness
+      - Reliable Evaluation
+      - Machine Learning
+    email: kimjh050223@gmail.com
+    homepage: https://github.com/jhwn223
+    photo: jihwan.jpg
+
+  - name: Jaehyeok Noh
+    description: "Learning what to keep and what to discard in visual data 🪶"
+    interest:
+      - Learned Image Compression
+      - Image Restoration
+      - Computer Vision
+    email: nojh4237@cau.ac.kr
+    photo: Jaehyeok.jpg
 
   - name: Yoon-Hoo Lee
     description: "Exploring balancing inductive bias and efficiency in machine learning ⚖️"
@@ -105,6 +133,15 @@ undergraduate:
     email: brian122990@cau.ac.kr
     homepage: 
     photo: yoonhoo.jpg
+
+  - name: Jaeyeon Kim
+    description: "Exploring AI in greater depth and studying generative AI :rocket:"
+    interest:
+      - AI
+      - ML
+      - Generative AI
+    email: gilbert2093@cau.ac.kr
+    photo: jaeyeon.jpg
 
   - name: Yun-Hu Ko
     description: "Exploring the mathematical foundations of efficient inference in vision models :triangular_ruler:"
