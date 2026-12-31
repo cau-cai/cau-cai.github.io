@@ -115,15 +115,6 @@ undergraduate:
     homepage: https://github.com/jhwn223
     photo: jihwan.jpg
 
-  - name: Jaehyeok Noh
-    description: "Learning what to keep and what to discard in visual data 🪶"
-    interest:
-      - Learned Image Compression
-      - Image Restoration
-      - Computer Vision
-    email: nojh4237@cau.ac.kr
-    photo: Jaehyeok.jpg
-
   - name: Yoon-Hoo Lee
     description: "Exploring balancing inductive bias and efficiency in machine learning ⚖️"
     interest:
@@ -133,6 +124,15 @@ undergraduate:
     email: brian122990@cau.ac.kr
     homepage: 
     photo: yoonhoo.jpg
+
+  - name: Jaehyeok Noh
+    description: "Learning what to keep and what to discard in visual data 🪶"
+    interest:
+      - Learned Image Compression
+      - Image Restoration
+      - Computer Vision
+    email: nojh4237@cau.ac.kr
+    photo: Jaehyeok.jpg
 
   - name: Jaeyeon Kim
     description: "Exploring AI in greater depth and studying generative AI :rocket:"
